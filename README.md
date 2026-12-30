@@ -1,17 +1,19 @@
-### Hi there, I am Viraj! 👋
+### Hi, I'm Viraj
 
-I am a software engineer at Meta on large-scale content distribution. When I am not working, you will find me playing open-world or stealth games on my console. I am open to new and exciting career opportunities.
+Software engineer at Meta, working on large-scale ML infrastructure and
+distributed systems — the systems that roll out model snapshots and ads data
+safely across Meta's fleet. Previously four years at AWS Fraud Prevention,
+building distributed systems that protect customers.
 
-- 📫 How to reach me: viraj.mavani1996@gmail.com
+Before that: computer-vision research (ICCV/CVPR workshops, WACV), an MS in
+Computer Science from UT Dallas, and
+[Anno-Mage](https://github.com/virajmavani/semi-auto-image-annotation-tool),
+a semi-automatic image annotation tool I still maintain
+([PyPI](https://pypi.org/project/anno-mage/)).
 
-<!--
-**virajmavani/virajmavani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Outside work: certified rescue diver, open-world and stealth games, and
+writing about distributed systems.
 
-Here are some ideas to get you started:
-
-- 🤔 I’m looking for help with ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=virajmavani&layout=compact&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+- 🌐 [virajmavani.com](https://virajmavani.com)
+- ✍️ [Writing](https://virajmavani.com/blog/)
+- 📫 viraj.mavani1996@gmail.com
